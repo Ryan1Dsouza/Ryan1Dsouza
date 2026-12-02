@@ -1,11 +1,11 @@
 <div align="center">
 
-<a href="https://kanglish-web.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Ryan+David+Dsouza;On-Device+AI+%26+Voice+Interfaces;Low-Resource+NLP+(Kanglish+%26+Tuluglish);Real-Time+Web+%26+Mobile+Systems" alt="Typing SVG" />
+<a href="https://github.com/Ryan1Dsouza">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Ryan+David+Dsouza;On-Device+AI+%26+Voice+Interfaces;Real-Time+Web+%26+Mobile+Systems;Applied+ML+%26+Edge+Engineering" alt="Typing SVG" />
 </a>
 
 <p>
-  <a href="https://kanglish-web.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-Kanglish_Web-238636?style=for-the-badge&logo=vercel&logoColor=white" alt="Kanglish Web" /></a>
+  <a href="https://workshopnucleus.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-Workshop_Nucleus-238636?style=for-the-badge&logo=vercel&logoColor=white" alt="Workshop Nucleus" /></a>
   <a href="mailto:ryan1dsouza89@gmail.com"><img src="https://img.shields.io/badge/Email-ryan1dsouza89%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -17,7 +17,6 @@
 
 | Project | Summary | Stack | Links |
 | --- | --- | --- | --- |
-| **Kanglish Web & Translator** | Romanized Kannada (*Kanglish*) & Tulu (*Tuluglish*) translator with local `llama.cpp` inference, voice translation, and private dictionaries | `Python` `llama.cpp` `Supabase` `Vercel` | [Repo](https://github.com/Ryan1Dsouza/kanglish-web) · [Live](https://kanglish-web.vercel.app) |
 | **Workshop Nucleus** | Phone-as-controller multiplayer platform streaming native Android/iOS motion sensors over BLE and WebRTC | `JavaScript` `WebRTC` `BLE` `Redis` | [Repo](https://github.com/Ryan1Dsouza/workshopNucleus) · [Live](https://workshopnucleus.vercel.app) |
 | **AgentBlazer Portal** | Interactive 3D WebGL experience with multi-theme Three.js scenes, virtual joystick controls, and real-time Firebase chat | `TypeScript` `React` `Three.js` `Firebase` | [Repo](https://github.com/Ryan1Dsouza/agentblazer-CodeBlooded) · [Live](https://agentblazer-nine.vercel.app) |
 
@@ -26,9 +25,6 @@
 
 <br />
 
-- **Kanglish Web & Translator** ([github.com/Ryan1Dsouza/kanglish-web](https://github.com/Ryan1Dsouza/kanglish-web))
-  - Hybrid offline/cloud translation across **20 language directions** (English, Kanglish, Tuluglish, Kannada, Tulu).
-  - Runs quantized **Gemma GGUF (`llama.cpp`)** locally on desktop with **Supabase** auth & private multi-dialect dictionaries, plus **Gemini** verification and audio translation on the hosted Vercel app.
 - **Workshop Nucleus** ([github.com/Ryan1Dsouza/workshopNucleus](https://github.com/Ryan1Dsouza/workshopNucleus))
   - Native **Android/iOS BLE & IMU sensor bridge** turning phones into low-latency motion controllers.
   - Supports **2–8 player** local split-screen and online rooms via **WebRTC** peer-to-peer streams and **Upstash Redis / Socket.IO** signaling.
@@ -72,7 +68,7 @@
 
 <br />
 
-<img src="https://streak-stats.demolab.com/?user=Ryan1Dsouza&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=Ryan1Dsouza&theme=github_dark-blue&hide_border=true" alt="GitHub Streak" />
 
 <br /><br />
 
