@@ -13,24 +13,21 @@
 
 ---
 
-### Featured Projects
+### Featured Project
 
 | Project | Summary | Stack | Links |
 | --- | --- | --- | --- |
-| **Workshop Nucleus** | Phone-as-controller multiplayer platform streaming native Android/iOS motion sensors over BLE and WebRTC | `JavaScript` `WebRTC` `BLE` `Redis` | [Repo](https://github.com/Ryan1Dsouza/workshopNucleus) · [Live](https://workshopnucleus.vercel.app) |
-| **AgentBlazer Portal** | Interactive 3D WebGL experience with multi-theme Three.js scenes, virtual joystick controls, and real-time Firebase chat | `TypeScript` `React` `Three.js` `Firebase` | [Repo](https://github.com/Ryan1Dsouza/agentblazer-CodeBlooded) · [Live](https://agentblazer-nine.vercel.app) |
+| **Workshop Nucleus** | Phone-as-controller multiplayer platform streaming native Android/iOS motion sensors over BLE and WebRTC | `JavaScript` `WebRTC` `BLE` `Android/iOS` `Redis` | [Repo](https://github.com/Ryan1Dsouza/workshopNucleus) · [Live](https://workshopnucleus.vercel.app) |
 
 <details>
-<summary><b>Click to explore project architecture & engineering highlights</b></summary>
+<summary><b>Click to explore architecture & engineering highlights</b></summary>
 
 <br />
 
 - **Workshop Nucleus** ([github.com/Ryan1Dsouza/workshopNucleus](https://github.com/Ryan1Dsouza/workshopNucleus))
-  - Native **Android/iOS BLE & IMU sensor bridge** turning phones into low-latency motion controllers.
+  - Built native **Android (Kotlin) and iOS (Swift) BLE & IMU sensor bridges** turning everyday phones into low-latency motion controllers.
   - Supports **2–8 player** local split-screen and online rooms via **WebRTC** peer-to-peer streams and **Upstash Redis / Socket.IO** signaling.
-- **AgentBlazer Portal** ([github.com/Ryan1Dsouza/agentblazer-CodeBlooded](https://github.com/Ryan1Dsouza/agentblazer-CodeBlooded))
-  - Built with **React Three Fiber**, **GSAP**, and custom shaders across three synchronized 3D worlds (Violet, Inferno, Frost).
-  - Features an authenticated **Firestore** real-time community hub, bot commands, and responsive desktop/mobile controls.
+  - Designed for zero-internet local play alongside cloud-hosted lobbies deployed on Vercel.
 
 </details>
 
@@ -45,7 +42,6 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white)
